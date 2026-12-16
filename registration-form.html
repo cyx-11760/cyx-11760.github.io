@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Registration Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Nanjing University of Information Science &amp; Technology</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="text-formatting.html">Text Formatting</a> |
+        <a href="multimedia.html">Multimedia</a> |
+        <a href="campus-info.html">Campus Info</a> |
+        <a href="registration-form.html">Registration</a> |
+        <a href="login.html">Login</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <div class="container">
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="get">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter a password">
+
+            <label>Gender:</label>
+            <label class="inline"><input type="radio" id="male" name="gender" value="male"> Male</label>
+            <label class="inline"><input type="radio" id="female" name="gender" value="female"> Female</label>
+            <label class="inline"><input type="radio" id="other" name="gender" value="other"> Other</label>
+
+            <label for="major">Select Your Major:</label>
+            <select id="major" name="major">
+                <option value="Computer Science">Computer Science</option>
+                <option value="Environmental Science">Environmental Science</option>
+                <option value="Business Administration">Business Administration</option>
+                <option value="Physics">Physics</option>
+            </select>
+
+            <label>Skills (choose all that apply):</label>
+            <label class="inline"><input type="checkbox" id="coding" name="skills" value="coding"> Coding</label>
+            <label class="inline"><input type="checkbox" id="design" name="skills" value="design"> Design</label>
+            <label class="inline"><input type="checkbox" id="writing" name="skills" value="writing"> Writing</label>
+            <label class="inline"><input type="checkbox" id="public_speaking" name="skills" value="public_speaking"> Public Speaking</label>
+
+            <br>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+        </form>
+
+        <p style="text-align: center;">
+            Already have an account?
+            <button type="button" onclick="location.href='login.html'">Go to Login</button>
+        </p>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Campus Website. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
